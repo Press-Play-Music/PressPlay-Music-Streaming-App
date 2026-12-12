@@ -6,7 +6,7 @@
 
 **PressPlay is a music streaming app for Android and the Web** — fast search, synced lyrics, spatial audio, offline playback and a library that follows you from phone to browser.
 
-[![Download APK 0.2.6](https://img.shields.io/badge/Download-APK_0.2.6-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://pressplay-backend.vercel.app/api/download-apk)
+[![Download APK 0.2.6](https://img.shields.io/badge/Download-APK_0.2.6-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://pressplay-download.vercel.app/)
 [![Open PressPlay Web](https://img.shields.io/badge/Open-PressPlay_Web-0969da?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pressplay-web.vercel.app/)
 [![Download site](https://img.shields.io/badge/Visit-Download_Site-8250df?style=for-the-badge)](https://pressplay-download.vercel.app/)
 
@@ -19,7 +19,7 @@
 <img src="https://pressplay-download.vercel.app/screenshots/player.webp" alt="PressPlay player screen" width="260" />
 <img src="https://pressplay-download.vercel.app/screenshots/search.webp" alt="PressPlay search screen" width="260" />
 
-**[⬇️ Download the APK](https://pressplay-backend.vercel.app/api/download-apk) · [🌐 Open PressPlay Web](https://pressplay-web.vercel.app/) · [📱 Download site](https://pressplay-download.vercel.app/)**
+**[⬇️ Download the APK](https://pressplay-download.vercel.app/) · [🌐 Open PressPlay Web](https://pressplay-web.vercel.app/) · [📱 Download site](https://pressplay-download.vercel.app/)**
 
 </div>
 
@@ -56,13 +56,13 @@ Most music apps make you work before you can listen. PressPlay gets out of the w
 
 | Platform | Link | Notes |
 |---|---|---|
-| 📱 **Android APK** | **[Download PressPlay 0.2.6](https://pressplay-backend.vercel.app/api/download-apk)** | Android 7 or newer |
+| 📱 **Android APK** | **[Download PressPlay 0.2.6](https://pressplay-download.vercel.app/)** | Android 7 or newer — get the APK from the official download site |
 | 🌐 **PressPlay Web** | **[pressplay-web.vercel.app](https://pressplay-web.vercel.app/)** | Runs in your browser, nothing to install |
 | 🏠 **Download site** | **[pressplay-download.vercel.app](https://pressplay-download.vercel.app/)** | Screenshots, details and both download options |
 
 ## 📲 Installation (Android)
 
-1. **[Download the APK](https://pressplay-backend.vercel.app/api/download-apk)** (version **0.2.6**) on your Android phone or tablet.
+1. Go to the **[official download site](https://pressplay-download.vercel.app/)** and download the APK (version **0.2.6**) on your Android phone or tablet.
 2. Open the downloaded file. If Android asks, allow installation from your browser or file manager — this is normal for apps installed outside an app store.
 3. Tap **Install**, then open PressPlay.
 4. *(Optional)* Sign in with your Google account to sync your history, favourites, playlists, settings and username with PressPlay Web.
@@ -104,7 +104,7 @@ This repository is the official home of PressPlay for downloads and information.
 
 - **Star this repository** so more people can find it.
 - **Share it** with a friend who loves music: [pressplay-download.vercel.app](https://pressplay-download.vercel.app/)
-- **Try it now**: [Download the APK](https://pressplay-backend.vercel.app/api/download-apk) or [open PressPlay Web](https://pressplay-web.vercel.app/).
+- **Try it now**: [Download the APK](https://pressplay-download.vercel.app/) or [open PressPlay Web](https://pressplay-web.vercel.app/).
 
 ---
 
@@ -112,6 +112,6 @@ This repository is the official home of PressPlay for downloads and information.
 
 **▶️ PressPlay — music streaming for Android and Web.**
 
-[Download APK 0.2.6](https://pressplay-backend.vercel.app/api/download-apk) · [PressPlay Web](https://pressplay-web.vercel.app/) · [Download site](https://pressplay-download.vercel.app/)
+[Download APK 0.2.6](https://pressplay-download.vercel.app/) · [PressPlay Web](https://pressplay-web.vercel.app/) · [Download site](https://pressplay-download.vercel.app/)
 
 </div>
