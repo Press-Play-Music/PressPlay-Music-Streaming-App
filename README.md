@@ -1,6 +1,6 @@
 <div align="center">
 
-# ▶️ PressPlayMusic YouTube Client
+# ▶️ PressPlay - Music Streaming App
 
 ### Your music. Your phone. Your browser. One press play.
 
