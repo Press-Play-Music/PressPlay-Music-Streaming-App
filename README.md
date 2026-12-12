@@ -4,6 +4,8 @@
 
 ### Your music. Your phone. Your browser. One press play.
 
+<img src="assets/pressplay-demo.gif" alt="PressPlay demo" width="360" />
+
 **PressPlay is a music streaming app for Android and the Web** — fast search, synced lyrics, spatial audio, offline playback and a library that follows you from phone to browser.
 
 [![Download APK 0.2.7](https://img.shields.io/badge/Download-APK_0.2.7-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://pressplay-download.vercel.app/)
