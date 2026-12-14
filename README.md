@@ -8,11 +8,11 @@
 
 **PressPlay is a music streaming app for Android and the Web** — fast search, synced lyrics, spatial audio, offline playback and a library that follows you from phone to browser.
 
-[![Download APK 0.3.2](https://img.shields.io/badge/Download-APK_0.3.2-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://pressplay-download.vercel.app/)
+[![Download APK 0.5](https://img.shields.io/badge/Download-APK_0.5-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://pressplay-download.vercel.app/)
 [![Open PressPlay Web](https://img.shields.io/badge/Open-PressPlay_Web-0969da?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pressplay-web.vercel.app/)
 
 ![Android 7+](https://img.shields.io/badge/Android-7%2B-3ddc84?style=flat-square&logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/Version-0.3.2-blue?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.5-blue?style=flat-square)
 ![Languages](https://img.shields.io/badge/Languages-13-orange?style=flat-square)
 ![Platforms](https://img.shields.io/badge/Platforms-Android_%7C_Web-black?style=flat-square)
 
@@ -25,6 +25,17 @@
 </div>
 
 ---
+
+
+## 🆕 What's new in 0.5
+
+- **Automatic source selection at startup** — PressPlay checks its primary source while loading and switches to the available alternative by itself if needed.
+- **More stable playback and seeking** — no more interruptions around the first minute, with automatic recovery that keeps your position.
+- **Corrected artwork everywhere** — covers are recovered automatically across your library, playlists, favourites, history and downloads.
+- **Simpler playlists** — search and add tracks inside a playlist, with clearer import and transfer.
+- **Faster whole-playlist downloads** — in the background, with cancellation and resume, plus a new option to delete all downloads.
+- **Liquid Glass, Full Black and Full White** interfaces, improved Stories sharing, truly differentiated audio quality and audio-output control.
+- **More stable sign-in and sync**, general fixes and smoother performance.
 
 ## ✨ Why PressPlay?
 
@@ -57,12 +68,12 @@ Most music apps make you work before you can listen. PressPlay gets out of the w
 
 | Platform | Link | Notes |
 |---|---|---|
-| 📱 **Android APK** | **[Download PressPlay 0.3.2](https://pressplay-download.vercel.app/)** | Android 7 or newer |
+| 📱 **Android APK** | **[Download PressPlay 0.5](https://pressplay-download.vercel.app/)** | Android 7 or newer |
 | 🌐 **PressPlay Web** | **[pressplay-web.vercel.app](https://pressplay-web.vercel.app/)** | Runs in your browser, nothing to install |
 
 ## 📲 Installation (Android)
 
-1. **[Download PressPlay 0.3.2](https://pressplay-download.vercel.app/)** on your Android phone or tablet.
+1. **[Download PressPlay 0.5](https://pressplay-download.vercel.app/)** on your Android phone or tablet.
 2. Open the downloaded file. If Android asks, allow installation from your browser or file manager — this is normal for apps installed outside an app store.
 3. Tap **Install**, then open PressPlay.
 4. *(Optional)* Sign in with your Google account to sync your history, favourites, playlists, settings and username with PressPlay Web.
@@ -112,6 +123,6 @@ This repository is the official home of PressPlay for downloads and information.
 
 **▶️ PressPlay — music streaming for Android and Web.**
 
-[Download APK 0.3.2](https://pressplay-download.vercel.app/) · [PressPlay Web](https://pressplay-web.vercel.app/)
+[Download APK 0.5](https://pressplay-download.vercel.app/) · [PressPlay Web](https://pressplay-web.vercel.app/)
 
 </div>
