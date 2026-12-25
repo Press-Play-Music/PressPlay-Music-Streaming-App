@@ -8,11 +8,11 @@
 
 **PressPlay is a music streaming app for Android and the Web** — fast search, synced lyrics, spatial audio, offline playback and a library that follows you from phone to browser.
 
-[![Download APK 0.5](https://img.shields.io/badge/Download-APK_0.6-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://pressplay-download.vercel.app/)
+[![Download APK 0.6.3](https://img.shields.io/badge/Download-APK_0.6.3-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://pressplay-download.vercel.app/)
 [![Open PressPlay Web](https://img.shields.io/badge/Open-PressPlay_Web-0969da?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pressplay-web.vercel.app/)
 
 ![Android 7+](https://img.shields.io/badge/Android-7%2B-3ddc84?style=flat-square&logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/Version-0.6-blue?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.6.3-blue?style=flat-square)
 ![Languages](https://img.shields.io/badge/Languages-13-orange?style=flat-square)
 ![Platforms](https://img.shields.io/badge/Platforms-Android_%7C_Web-black?style=flat-square)
 
@@ -27,13 +27,15 @@
 ---
 
 
-## 🆕 What's new in 0.6
+## 🆕 What's new in 0.6.3
 
-- **Smart and Hi-Quality** — when a real measured 320 kbps source is available, PressPlay uses it; otherwise it falls back to the best complete source, with no fake quality labels.
-- **Manual qualities** — Data Saver 48, Normal 96 and High 128 kbps in the player and Settings, with fast start and automatic conversion when needed.
-- **Simpler player** — queue and equalizer in the centre, lyrics, Spatial Audio and download in the bottom dock; tapping a track opens the full player.
-- **Chromecast and PlayShare** — send playback to your TV with artwork, title, queue and synced lyrics.
-- **More reliable search and start**, smart ~128 kbps cache after 30 seconds, and artwork saved with cache and downloads.
+- 🎄 **Happy holidays from PressPlay!** Share the music with anyone: [pressplay-download.vercel.app](https://pressplay-download.vercel.app/)
+- **Honest measured quality** — Smart picks the best real source, Data Saver plays at a real 96 kbps, High uses the best real quality available and Hi-Quality 320 kbps is manual only, with no fake labels. Encoding info shows the real measured kbps.
+- **Instant quality switching** — change quality manually and the track continues from the same position, with no restart and no buffering.
+- **New Explore** — swipe through reels with 30-second previews and press Play to hear the full song.
+- **Redesigned Library and lyrics**, a cleaner 4-tab navigation dock, and Settings from your profile.
+- **Working crossfade** and play/pause fade, equalizer **Volume+**, and base volume restored to 0 dB.
+- **PlayShare over DLNA with no codes** for compatible devices on your network; **Chromecast** stays separate for your TV.
 
 ## ✨ Why PressPlay?
 
@@ -66,12 +68,12 @@ Most music apps make you work before you can listen. PressPlay gets out of the w
 
 | Platform | Link | Notes |
 |---|---|---|
-| 📱 **Android APK** | **[Download PressPlay 0.5](https://pressplay-download.vercel.app/)** | Android 7 or newer |
+| 📱 **Android APK** | **[Download PressPlay 0.6.3](https://pressplay-download.vercel.app/)** | Android 7 or newer |
 | 🌐 **PressPlay Web** | **[pressplay-web.vercel.app](https://pressplay-web.vercel.app/)** | Runs in your browser, nothing to install |
 
 ## 📲 Installation (Android)
 
-1. **[Download PressPlay 0.5](https://pressplay-download.vercel.app/)** on your Android phone or tablet.
+1. **[Download PressPlay 0.6.3](https://pressplay-download.vercel.app/)** on your Android phone or tablet.
 2. Open the downloaded file. If Android asks, allow installation from your browser or file manager — this is normal for apps installed outside an app store.
 3. Tap **Install**, then open PressPlay.
 4. *(Optional)* Sign in with your Google account to sync your history, favourites, playlists, settings and username with PressPlay Web.
@@ -121,6 +123,6 @@ This repository is the official home of PressPlay for downloads and information.
 
 **▶️ PressPlay — music streaming for Android and Web.**
 
-[Download APK 0.5](https://pressplay-download.vercel.app/) · [PressPlay Web](https://pressplay-web.vercel.app/)
+[Download APK 0.6.3](https://pressplay-download.vercel.app/) · [PressPlay Web](https://pressplay-web.vercel.app/)
 
 </div>
