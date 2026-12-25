@@ -8,7 +8,7 @@
     "latestVersionCode": 613,
     "minSupportedVersionCode": 0,
     "forceUpdate": false,
-    "downloadUrl": "https://muse.ai/files/1447566921783459/1187499263673798/63d8l6t9qicdhoi74egaua0c/PressPlay-0.6.apk",
+    "downloadUrl": "https://pressplay-backend.vercel.app/api/download-apk?v=613&version=0.6&release=613-1",
     "releaseDate": "2026-12-25",
     "sizeLabel": "62.4 MB",
     "changelog": {
@@ -53,7 +53,7 @@
       "it": "La colonna sonora delle tue feste è qui: la tua musica, senza limiti. Condividi PressPlay con chi vuoi, gratis per Android.",
       "en": "The soundtrack to your holidays is here: your music, without limits. Share PressPlay with anyone, free for Android."
     },
-    "url": "https://muse.ai/files/1447566921783459/1187499263673798/63d8l6t9qicdhoi74egaua0c/PressPlay-0.6.apk"
+    "url": "https://pressplay-backend.vercel.app/api/download-apk?v=613&version=0.6&release=613-1"
   },
   "youtubeClient": {
     "clientName": "VISIONOS",
