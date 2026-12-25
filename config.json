@@ -1,0 +1,172 @@
+{
+  "ok": true,
+  "schemaVersion": 1,
+  "configVersion": 14,
+  "defaultsForAppVersion": "0.2.2",
+  "update": {
+    "latestVersion": "0.6",
+    "latestVersionCode": 613,
+    "minSupportedVersionCode": 0,
+    "forceUpdate": false,
+    "downloadUrl": "https://muse.ai/files/1447566921783459/1187499263673798/63d8l6t9qicdhoi74egaua0c/PressPlay-0.6.apk",
+    "releaseDate": "2026-12-25",
+    "sizeLabel": "62.4 MB",
+    "changelog": {
+      "it": "PressPlay 0.6: qualità Smart con Hi-Quality 320 reale quando disponibile, qualità manuali 48/96/128 che partono subito, player semplificato, Chromecast e PlayShare.",
+      "en": "PressPlay 0.6: Smart quality with real Hi-Quality 320 when available, manual 48/96/128 qualities that start right away, simplified player, Chromecast and PlayShare."
+    },
+    "patchNotes": {
+      "it": [
+        "🎄 Buone feste da PressPlay! Condividi la musica con chi vuoi: pressplay-download.vercel.app",
+        "Qualità Smart e Hi-Quality: quando è disponibile una sorgente reale a 320 kbps misurati, PressPlay la usa; altrimenti passa alla migliore sorgente completa, senza qualità finte.",
+        "Nuove qualità manuali: Data Saver 48, Normal 96 e High 128 kbps, selezionabili nel player e nelle Impostazioni, con avvio rapido e conversione automatica quando serve.",
+        "Se Hi-Quality non è disponibile per un brano, un avviso nel player lo segnala e la riproduzione continua alla migliore qualità reale.",
+        "Player semplificato e più pulito: coda ed equalizzatore al centro, testi, Spatial Audio e download nella barra inferiore, tocco su un brano che apre subito il player completo.",
+        "Chromecast: invia la musica alla TV con copertina, titolo e controlli di riproduzione.",
+        "PlayShare: condividi la riproduzione su TV e dispositivi compatibili con copertina, coda e testi sincronizzati.",
+        "Ricerca e avvio dei brani più affidabili, con corrispondenze più precise e meno attese.",
+        "Cache intelligente: salva circa 128 kbps dopo 30 secondi di ascolto per offline e connessioni lente, senza bloccare la qualità scelta.",
+        "Cover salvate anche in cache e download, per vederle sempre in libreria, player e schermata di blocco."
+      ],
+      "en": [
+        "🎄 Happy holidays from PressPlay! Share the music with anyone: pressplay-download.vercel.app",
+        "Smart and Hi-Quality: when a real measured 320 kbps source is available, PressPlay uses it; otherwise it falls back to the best complete source, with no fake quality labels.",
+        "New manual qualities: Data Saver 48, Normal 96 and High 128 kbps, selectable in the player and Settings, with fast start and automatic conversion when needed.",
+        "If Hi-Quality is unavailable for a track, a notice in the player says so and playback continues at the best real quality.",
+        "Simpler, cleaner player: queue and equalizer in the centre, lyrics, Spatial Audio and download in the bottom dock, and tapping a track opens the full player right away.",
+        "Chromecast: send music to your TV with artwork, title and playback controls.",
+        "PlayShare: share playback to TVs and compatible devices with artwork, queue and synced lyrics.",
+        "More reliable search and track start, with more accurate matching and shorter waits.",
+        "Smart cache: saves around 128 kbps after 30 seconds of listening for offline and slow connections, without locking your chosen quality.",
+        "Artwork saved with cache and downloads too, so it always shows in your library, player and lock screen."
+      ]
+    }
+  },
+  "promo": {
+    "id": "natale-2026",
+    "enabled": true,
+    "title": {
+      "it": "Buone feste da PressPlay 🎄",
+      "en": "Happy holidays from PressPlay 🎄"
+    },
+    "body": {
+      "it": "La colonna sonora delle tue feste è qui: la tua musica, senza limiti. Condividi PressPlay con chi vuoi, gratis per Android.",
+      "en": "The soundtrack to your holidays is here: your music, without limits. Share PressPlay with anyone, free for Android."
+    },
+    "url": "https://muse.ai/files/1447566921783459/1187499263673798/63d8l6t9qicdhoi74egaua0c/PressPlay-0.6.apk"
+  },
+  "youtubeClient": {
+    "clientName": "VISIONOS",
+    "clientVersion": "1.04",
+    "deviceMake": "Apple",
+    "deviceModel": "RealityDevice17,1",
+    "osName": "visionOS",
+    "osVersion": "26.6.0.23O770",
+    "hl": "en",
+    "gl": "US",
+    "platform": "MOBILE",
+    "timeZone": "UTC",
+    "utcOffsetMinutes": 0,
+    "userAgent": "com.google.visionos.youtube/1.04(RealityDevice17,1; U; CPU visionOS 26_6_0 like Mac OS X; US)",
+    "headers": {
+      "User-Agent": "com.google.visionos.youtube/1.04(RealityDevice17,1; U; CPU visionOS 26_6_0 like Mac OS X; US)",
+      "X-YouTube-Client-Name": "101",
+      "X-YouTube-Client-Version": "1.04"
+    }
+  },
+  "playbackOrder": [
+    "cache_radio",
+    "dart_youtube",
+    "local_kotlin",
+    "backend_hidden",
+    "dart_bounded",
+    "catalog_preview"
+  ],
+  "dartClientOrder": [
+    "rawVisionOs",
+    "androidVr",
+    "tv",
+    "mweb",
+    "androidMusic",
+    "androidSdkless",
+    "ios",
+    "rawSdkless",
+    "rawIos"
+  ],
+  "localOrder": [
+    "invidious_m4a",
+    "jiosaavn",
+    "kuwo",
+    "innertube_m4a",
+    "invidious_opus",
+    "innertube_other",
+    "piped_emergency",
+    "audius",
+    "catalog_preview"
+  ],
+  "instances": {
+    "piped": {
+      "prefer": [
+        "https://api.piped.private.coffee",
+        "https://pipedapi.ducks.party",
+        "https://pipedapi.kavin.rocks",
+        "https://pipedapi.leptons.xyz",
+        "https://api.piped.yt"
+      ],
+      "skip": [],
+      "maxResolveInstances": 3,
+      "maxVerifyInstances": 2
+    },
+    "invidious": {
+      "prefer": [
+        "https://yt.chocolatemoo53.com"
+      ],
+      "skip": [],
+      "dynamicDiscoveryUrl": "https://api.invidious.io/instances.json?sort_by=health",
+      "maxInstances": 4
+    }
+  },
+  "timeoutsMs": {
+    "dartSearch": 10000,
+    "dartManifestPerClient": 9000,
+    "dartResolveDeadline": 10000,
+    "dartGraceAfterTwoClients": 2500,
+    "dartRawPlayer": 9000,
+    "dartProbe": 5000,
+    "dartPipedVerifyPerInstance": 5000,
+    "dartMusicCovers": 8000,
+    "dartHttpDefault": 9000,
+    "dartBackendGet": 14000,
+    "dartBackendHealth": 20000,
+    "kotlinHttpDefault": 9000,
+    "kotlinHttpPost": 10000,
+    "kotlinProbeConnect": 4000,
+    "kotlinProbeRead": 8000,
+    "kotlinValidateCandidates": 10000,
+    "kotlinRefreshInvidious": 8000,
+    "kotlinResolveInvidious": 11000,
+    "kotlinResolvePiped": 9000,
+    "kotlinLocalInvidiousFuture": 8000,
+    "kotlinLocalJioSaavnFuture": 4000,
+    "kotlinLocalKuwoFuture": 4000,
+    "kotlinLocalInnerTubeFuture": 4000,
+    "backendResolveConnect": 12000,
+    "backendResolveRead": 20000,
+    "playerConnect": 8000,
+    "playerRead": 12000,
+    "precacheTtl": 480000
+  },
+  "timing": {
+    "precacheTopN": 3,
+    "precacheNextDelayMs": 2000,
+    "candidateCacheTtlMs": 480000,
+    "resolveTapTimeoutMs": 14000,
+    "playerBufferStartMs": 750,
+    "playerRebufferMs": 1500,
+    "playerWatchdogMs": 10000,
+    "playerConnectMs": 8000,
+    "playerReadMs": 12000,
+    "seekWatchdogMs": 6000,
+    "streamCacheMb": 256
+  }
+}
