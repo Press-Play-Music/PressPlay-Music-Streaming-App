@@ -8,11 +8,11 @@
 
 **PressPlay is a music streaming app for Android and the Web** — fast search, synced lyrics, spatial audio, offline playback and a library that follows you from phone to browser.
 
-[![Download APK 0.5](https://img.shields.io/badge/Download-APK_0.5-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://pressplay-download.vercel.app/)
+[![Download APK 0.5](https://img.shields.io/badge/Download-APK_0.6-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://pressplay-download.vercel.app/)
 [![Open PressPlay Web](https://img.shields.io/badge/Open-PressPlay_Web-0969da?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pressplay-web.vercel.app/)
 
 ![Android 7+](https://img.shields.io/badge/Android-7%2B-3ddc84?style=flat-square&logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/Version-0.5-blue?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.6-blue?style=flat-square)
 ![Languages](https://img.shields.io/badge/Languages-13-orange?style=flat-square)
 ![Platforms](https://img.shields.io/badge/Platforms-Android_%7C_Web-black?style=flat-square)
 
@@ -27,15 +27,13 @@
 ---
 
 
-## 🆕 What's new in 0.5
+## 🆕 What's new in 0.6
 
-- **Automatic source selection at startup** — PressPlay checks its primary source while loading and switches to the available alternative by itself if needed.
-- **More stable playback and seeking** — no more interruptions around the first minute, with automatic recovery that keeps your position.
-- **Corrected artwork everywhere** — covers are recovered automatically across your library, playlists, favourites, history and downloads.
-- **Simpler playlists** — search and add tracks inside a playlist, with clearer import and transfer.
-- **Faster whole-playlist downloads** — in the background, with cancellation and resume, plus a new option to delete all downloads.
-- **Liquid Glass, Full Black and Full White** interfaces, improved Stories sharing, truly differentiated audio quality and audio-output control.
-- **More stable sign-in and sync**, general fixes and smoother performance.
+- **Smart and Hi-Quality** — when a real measured 320 kbps source is available, PressPlay uses it; otherwise it falls back to the best complete source, with no fake quality labels.
+- **Manual qualities** — Data Saver 48, Normal 96 and High 128 kbps in the player and Settings, with fast start and automatic conversion when needed.
+- **Simpler player** — queue and equalizer in the centre, lyrics, Spatial Audio and download in the bottom dock; tapping a track opens the full player.
+- **Chromecast and PlayShare** — send playback to your TV with artwork, title, queue and synced lyrics.
+- **More reliable search and start**, smart ~128 kbps cache after 30 seconds, and artwork saved with cache and downloads.
 
 ## ✨ Why PressPlay?
 
